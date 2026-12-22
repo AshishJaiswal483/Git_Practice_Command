@@ -4,7 +4,6 @@ public class Main {
 
         System.out.println("Welcome to git command ");
 
-        System.out.println("Welcome to git command practice");
 
     }
 }
